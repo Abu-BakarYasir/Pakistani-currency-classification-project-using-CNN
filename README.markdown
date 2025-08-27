@@ -69,6 +69,15 @@ The model was evaluated on the test set using:
   - Weighted average F1-score: 0.95
 
 The detailed classification report is available in the notebook's output.
+## ScreenShots of Results:
+<img width="711" height="371" alt="image" src="https://github.com/user-attachments/assets/af01bc97-3739-4b1f-b8a3-1cb0afe89ed6" />
+
+## Confusion Matrix:
+<img width="667" height="482" alt="image" src="https://github.com/user-attachments/assets/3d7be710-e8cf-486e-90a5-fe78c7a43e3d" />
+
+## Model Accuracy:
+<img width="708" height="278" alt="image" src="https://github.com/user-attachments/assets/e4279da2-5f03-41fa-939d-3e4a7714f43c" />
+
 
 ## Results
 The CNN model achieved high accuracy (95%) on the test set, demonstrating effective classification of Pakistani currency notes. The classification report indicates balanced performance across all denominations, with minor variations in precision and recall for some classes (e.g., class '10' had a slightly lower recall of 0.86). The training and validation accuracy improved steadily over epochs, with the model showing no significant signs of overfitting in the provided output.
